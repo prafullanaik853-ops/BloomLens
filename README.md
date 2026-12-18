@@ -25,7 +25,7 @@ BloomLens is a machine learning web tool that predicts the Bloom's taxonomy leve
 
 | Single question: prediction | Rewriting and verification |
 |---|---|
-| ![Prediction](single question.png) | ![Rewriting](images/rewriting.png) |
+| ![Prediction](images/prediction.png) | ![Rewriting](images/rewriting.png) |
 
 | Question paper: table of levels | Level distribution |
 |---|---|
@@ -55,3 +55,4 @@ A public Bloom's-labeled question dataset from Kaggle: <https://www.kaggle.com/d
 ## Project
 
 Mini project, Department of CSE, PACE, 2026-2027.
+
