@@ -21,15 +21,7 @@ BloomLens is a machine learning web tool that predicts the Bloom's taxonomy leve
 4. **Question paper analyzer:** Classifies every question in a paper and computes the level distribution.
 5. **Gradio interface:** A browser page with a Single question tab and a Question paper tab.
 
-## Screenshots
 
-| Single question: prediction | Rewriting and verification |
-|---|---|
-| ![Prediction](images/prediction.png) | ![Rewriting](images/rewriting.png) |
-
-| Question paper: table of levels | Level distribution |
-|---|---|
-| ![Table](images/paper-table.png) | ![Pie chart](images/pie-chart.png) |
 
 ## Tech stack
 
